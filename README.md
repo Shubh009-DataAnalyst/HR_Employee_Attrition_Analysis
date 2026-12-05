@@ -480,5 +480,5 @@ HR_Employee_Attrition_Analysis/
 
 ## Author
 
-**Shubham Bhatt** | Aspiring Data Analyst
+**Shubham Bhatt** | Aspiring Data Analyst <br>
 GitHub: [Shubh009-DataAnalyst](https://github.com/Shubh009-DataAnalyst)
